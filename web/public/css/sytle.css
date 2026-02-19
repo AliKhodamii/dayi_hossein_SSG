@@ -24,6 +24,45 @@ input {
   border-radius: 0.3vh;
   direction: ltr;
 }
+
+select {
+  padding: 0.5vh 1vh;
+  width: 7vh;
+  font-size: 2.2vh;
+  border: 2px solid #155f82;
+  border-radius: 0.5vh;
+  background-color: #ffffff;
+  color: #333;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: left 0.7vh center;
+  background-size: 1.5vh;
+  padding-left: 2.5vh;
+  transition: all 0.3s ease;
+}
+
+select:hover {
+  border-color: #0f9ed5;
+  box-shadow: 0 0 5px rgba(15, 158, 213, 0.3);
+  background-color: #f9fafb;
+}
+
+select:focus {
+  outline: none;
+  border-color: #0f9ed5;
+  box-shadow: 0 0 8px rgba(15, 158, 213, 0.5);
+  background-color: #f9fafb;
+}
+
+select option {
+  background-color: #ffffff;
+  color: #333;
+  padding: 0.5vh 1vh;
+}
 img {
   width: 2.5vh;
   display: inline-block;
@@ -92,7 +131,7 @@ Button {
   text-align: center;
 }
 .autoIrrTable tr {
-  height: 5vh;
+  height: 8vh;
 }
 /*  */
 .autoIrrTable tbody:nth-of-type(2) tr {
@@ -103,6 +142,9 @@ Button {
 }
 .autoIrrTable {
   border-collapse: collapse;
+}
+#autoIrrDetail tr {
+  padding: 2vh;
 }
 .greenButton {
   background: #196b24;
@@ -208,7 +250,10 @@ Button {
   flex-direction: column;
 }
 #disConDiv h1 {
-  text-shadow: -1px 1px 0 #fff, 1px 1px 0 #fff, 1px -1px 0 #fff,
+  text-shadow:
+    -1px 1px 0 #fff,
+    1px 1px 0 #fff,
+    1px -1px 0 #fff,
     -1px -1px 0 #fff;
 }
 

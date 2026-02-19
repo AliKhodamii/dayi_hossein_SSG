@@ -169,9 +169,9 @@ function updateDuration() {
   var m = 0;
   var h = 0;
   h = Math.floor(sysInfo.duration / 60);
-  if (h.toString().length < 2) h = "0" + h;
   m = sysInfo.duration % 60;
-  if (m.toString().length < 2) m = "0" + m;
+
+  // Set the select values (they will match the option values)
   document.getElementById("durationMin").value = m;
   document.getElementById("durationHour").value = h;
 
